@@ -1,6 +1,274 @@
-/* .links a {
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #29465c;
+    width: 100%;
+    font-family: sans-serif;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 10px;
+    color: #bac3ca;
+}
+.logo{
+    display: flex;
+    align-items: center;
+}
+.logo img{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+.nav-links a{
+    margin: 20px;
+    color: #bac3ca;
+    text-decoration: none;
+}
+/* CAROUSEL */
+.carousel{
+    width: 100%;
+}
+
+.carousel-product{
+    width: 60%;
+    height: 40%;
+    margin: auto;
+    background-color:#315f93 ;
+    padding: 5%;
+    border-radius: 20px;
+    text-align: center;
+    color: #fff;
+}
+
+.carousel-product img{
+width: 100px;
+margin: 20px 0;
+}
+.carousel-product h3{
+    font-size: 3rem;
+    margin: 20px 0;
+}
+.carousel-product p{
+    font-size: 1.3rem;
+}
+.carousel-cta{
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    margin: 20px 0;
+}
+.cta{
+    display:  flex;
+    margin: 20px;
+    padding: 20px;
+    border: 2px solid white;
+    border-radius: 50px;
+    color: #fff;
+    font-size: 1.5em;
+    font-weight: 500;
+
+}
+.cta i{
+    margin-left: 10px;
+}
+/* SERVICE */
+.service-sec{
+    width: 100%;
+    text-align: center;
+    color: #bac3ca;
+    margin: 5% 0;
+}
+.service-img img{
+    width: 100px;
+    margin: 5% 0;
+}
+.card{
+    background-color: #144a6e;
+    margin: 10px;
+    padding: 20px;
+    padding-bottom: 0;
+    border-radius: 20px;
+        /* background-image: linear-gradient(0deg, #144a6e, #316b93 33%, #081c2a 66%, #1a394f); */
+}
+.service{
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    margin: 5% 0;
+/* margin: 10px; */
+}
+.android{
+    grid-column: 1/4;
+}
+.ios{
+    grid-column: 4/7;
+}
+.phone{
+    grid-column: 1/3;
+}
+.computer{
+    grid-column: 3/5;
+}
+.broken{
+    grid-column: 5/7;
+}
+.service-cta{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 10px;
+    /* margin-bottom: 0px; */
+    color: #fff;
+}
+.service-cta .cta{
+    padding: 10px;
+    border-radius: 5px;
+    font-size: 16px;
+    border: none;
+    cursor: pointer;
+}
+.app-download{
+    display: flex;
+    margin: 10px;
+    justify-content: space-between;
+    background-color: #4285f4;
+}
+.app-download h4{
+    margin-left: 10px;
+}
+
+.learn{
+    background-color: #11bca3;
+}
+.service-text h3{
+    margin: 10px;
+}
+/* MORE PRODUCTS */
+.more{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+    color: #848e95;
+}
+.more h3{
+    margin-right: 20px;
+}
+/* VIEWS */
+.views{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    color: #94a2ad;
+}
+.views-title{
+    font-size: 24px;
+    margin: 20px 0;
+}
+.links a{
     display: block;
+    text-decoration: none;
+    margin: 10px 0;
+    color: #94a2ad;
+    font-size: 18px;
+
 }
 .links a i{
-    margin: 10px;
+    /* display: none; */
+    margin-right: 10px;
+}
+/* .links a i:hover{
+    display: block;
 } */
+ .achieved{
+    width: 100%;
+    /* margin: auto; */
+    text-align: center;
+    background-color: #4285f4;
+    padding: 8% 0;
+    padding-bottom: 2%;
+ }
+ .achieve-card{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    gap: 10px;
+    margin: 20px auto;
+ }
+ .card-item{
+    position: relative;
+    background-color: #fff;
+    padding: 10% 20% ;
+    padding-bottom: 0;
+    height: 200px;
+    border-radius: 10px;
+    box-shadow: 0 3px 5px #3a7d9d;;
+    
+ }
+ .card-item img{
+    position: absolute;
+    top: -20%;
+    left: 40%;
+    width: 20%;
+
+ }
+ .card-item h3{
+    margin: 30px;
+ }
+ .card-item p{
+    color: #606060;
+    margin-top: 20px;
+ }
+ /* MENTIONS */
+ .mention{
+    width: 100%;
+    /* margin: 50px auto; */
+    padding: 50px 0;
+    text-align: center;
+    background-color: #fff;
+ }
+ .mention h2{
+    font-size: 30px;
+    margin: 10px;
+    color: #333;
+ }
+ .mention-img{
+    padding: 5% 0;
+ }
+ .mention-img img{
+    width: 190px;
+    height: 110px;
+    margin: 10px ;
+    padding:  20px 30px;
+    border-radius: 10px;
+    box-shadow: 0 3px 5px #d2d2d2;
+    background-color: #ebedee;
+ }
+ /* WHY CHOOSE US */
+ .choose-container{
+    width: 100%;
+    text-align: center;
+    color: #fff;
+ }
+ .choose{
+    display: flex;
+    justify-content: space-between;
+    padding: 30px 0;
+ }
+ .choose-card{
+    padding: 50px;
+ }
+ .choose-card img{
+    width: 100px;
+ }
+
+
