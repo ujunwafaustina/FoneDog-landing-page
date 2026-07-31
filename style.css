@@ -67,12 +67,27 @@ nav{
     align-items: center;
     border-bottom: 2px solid #2f6e90;
 }
-/* #mobile-search{
-     background: none; 
-     border: none;
-     border-bottom: 2px solid #2f6e90; 
 
-} */
+ @media screen and (max-width:1200px) {
+     nav{
+        background: #fff;
+        margin-bottom: 20px;
+        color: #000;
+    }
+    .nav-links{
+        display: none;
+    }
+    .dropdown{
+        display: block;
+        font-size: 3rem;
+    }
+    .dropdown-content a{
+        font-size: 1.5rem;
+    }
+    .dropdown:hover .dropdown-content{
+        display: flex;
+    }
+ }
 @media screen and (max-width: 768px) {
     nav{
         background: #fff;
@@ -170,12 +185,14 @@ nav{
     padding: 20px;
     border: 2px solid white;
     border-radius: 50px;
+    justify-content: center;
     color: #fff;
     font-size: 1.5em;
     font-weight: 500;
     transition: background, color 0.5s ease-in-out;
 
 }
+
 .cta:hover{
     background: #fff;
     color: #000;
@@ -193,6 +210,11 @@ nav{
     }
     .carousel-cta{
         flex-direction: column;
+    }
+    .cta{
+        background: #fff;
+        color: #000;
+        text-align: center;
     }
 }
 /* SERVICE */
@@ -276,6 +298,23 @@ nav{
 }
 .service-text h3{
     margin: 10px;
+}
+@media screen and (max-width:1200px) {
+    .service-header{
+        font-size: 1.5rem;
+        padding: 10px;
+    }
+    .card {
+        padding: 10px ;
+        font-size: 1.2em;
+    }
+    .service-cta{
+        flex-direction: column;
+        text-align: center;
+    }
+    .app-download{
+        margin-bottom: 0;
+    }
 }
 @media screen and (max-width: 768px) {
     .service{
@@ -362,6 +401,23 @@ nav{
     margin-left: 30px;
     color: #fff;
 }
+@media screen and (max-width:1200px) {
+    .views{
+        flex-direction: column;
+    }
+    .links a{
+        font-size: 1.5rem;
+    }
+    .links a:hover{
+        margin-left: 0;
+    }
+    .links a i{
+        display: none;
+    }
+     .views-img{
+        margin: 20px ;
+    }
+}
 @media screen and (max-width:768px) {
     .views{
         flex-direction: column;
@@ -431,6 +487,18 @@ nav{
     color: #606060;
     margin-top: 20px;
  }
+ @media screen and (max-width:1200px) {
+    .achieve-card{
+        grid-template-columns: 1fr 1fr;
+    }
+    .card-item p{
+        font-size: 1.3rem;
+    }
+     .card-item h3{
+        font-size: 1.5rem;
+    }
+   
+ }
  @media screen and (max-width:768px) {
     .achieve-card{
         grid-template-columns: 1fr;
@@ -455,6 +523,7 @@ nav{
     justify-content: center;
     align-items: center;
     padding: 5% 0;
+    width: 100%;
 
  }
  .mention-img img{
@@ -465,6 +534,15 @@ nav{
     border-radius: 10px;
     box-shadow: 0 3px 5px #d2d2d2;
     background-color: #ebedee;
+ }
+ @media screen and (max-width:1200px) {
+    .mention-img {
+        flex-wrap: wrap;
+        padding-left:  20px;
+    }
+    .mention-img img{
+        width:200px;
+    }
  }
  @media screen and (max-width:768px) {
     .mention-img{
@@ -495,6 +573,12 @@ nav{
  .choose-card h3{
     margin: 20px 0;
     font-weight: 500;
+ }
+ @media screen and (max-width:1200px) {
+    .choose-card{
+        padding: 50px 10px 30px 10px;
+        font-size: 1.3rem;
+    }
  }
  @media screen and (max-width: 768px) {
     .choose{
@@ -538,9 +622,7 @@ nav{
  #email{
     border-bottom: 1px solid;
  }
- /* #email:focus{
-    border: none;
- } */
+ 
  .submit-btn{
     background-color: #000;
     color: #fff;
@@ -582,6 +664,26 @@ nav{
  details[open] summary i{
     transform: rotate(180deg);
  }
+ @media screen and (max-width:1200px) {
+    .desktop-menu{
+        display: none;
+    }
+    .mobile-menu{
+        display: block;
+    }
+    .mobile-menu details{
+        border-bottom: 2px solid;
+        font-size: 1.5rem;
+        
+    }
+    .newsletter p, #email, .submit-btn{
+        font-size: 1.5rem;
+    }
+    #email{
+        width: 85%;
+        border-bottom: 2px solid;
+    }
+ }
  @media screen and (max-width:768px) {
     .mobile-menu{
         display: block;
@@ -593,7 +695,8 @@ nav{
         width: 100%;
     }
     #email{
-        padding-right: 27%;
+        width: 70%;
+        border-bottom: 1px solid;
     }
  }
  /* FOOOTER */
@@ -614,6 +717,19 @@ nav{
     font-size: 14px;
     color: #606060;
  }
+ @media screen and (max-width:1200px) {
+    .footer{
+        flex-direction: column;
+        gap: 20px;
+    }
+    .copyright{
+        font-size: 1rem;
+    }
+    .footer-img img{
+        width: 90vw;
+    }
+ }
+
  @media screen and (max-width:768px) {
     .footer{
         flex-direction: column;
